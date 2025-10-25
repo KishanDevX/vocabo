@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>levels here</title>
+    <link rel="stylesheet" href="../../global.css" />
+    <link rel="stylesheet" href="../styles/tables.css">
+  </head>
+  <body>
+    <h1>beginner level</h1>
+    <div id="tables"></div>
+    <script type="module">
+      import level1_data from "../data/lvl1.js";
+      import tables from "../data/tmplates.js";
+
+      const ground = document.querySelector("#tables");
+      for (let i = 0; i < level1_data.length; i++) {
+        ground.innerHTML += tables(level1_data[i]);
+      }
+    </script>
+  </body>
+</html>
